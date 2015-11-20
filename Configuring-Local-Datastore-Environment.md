@@ -35,6 +35,14 @@ gcd start --testing my-project
 
 Where `my-project` is your local project directory.
 
+#### Temporarily: install Spine core-java to the local Maven repository
+
+It is also required to checkout [Spine core-java](https://github.com/SpineEventEngine/core-java) project, build it and install to the local Maven repository.  
+Please run the following command:
+```
+gradlew publishToMavenLocal
+```
+
 
 #### See Also
 * [Using the GCD tool](https://cloud.google.com/datastore/docs/tools/)
