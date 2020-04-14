@@ -1,1 +1,1 @@
-Welcome to the gae-java wiki!
+[Configuring Local Datastore Environment](https://github.com/SpineEventEngine/gcloud-java/wiki/Configuring-Local-Datastore-Environment)
